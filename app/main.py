@@ -27,10 +27,10 @@ books = {}
 
 @app.get("/", status_code=status.HTTP_200_OK)
 async def hello_world():
-    return {"messsage: ": "hello, world"}
+    return {"message": "hello, world"}
 
 
-@app.get("/boooks", status_code=status.HTTP_200_OK)
+@app.get("/books", status_code=status.HTTP_200_OK)
 async def get_books():
     return books
 
